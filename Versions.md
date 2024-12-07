@@ -1,3 +1,7 @@
+# Versions
+
+Versions of this repo. When doing pull requests, target the version branch you want to update. Do **not** target unsupported version branches.
+
 | Version | Branch | PHP | Status |
 | --- | --- | --- | --- |
 | [`3.3`](https://github.com/sirn-se/websocket-php/tree/3.3.0) | `v3.3-main` | `^8.1` | ⬜ Upcoming version |
