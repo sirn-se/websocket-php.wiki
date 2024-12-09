@@ -1,7 +1,3 @@
-# Versions
-
-Versions of this repo. When doing pull requests, target the version branch you want to update. Do **not** target unsupported version branches.
-
 | Version | Branch | PHP | Status |
 | --- | --- | --- | --- |
 | [`3.3`](https://github.com/sirn-se/websocket-php/tree/3.3.0) | `v3.3-main` | `^8.1` | ⬜ Upcoming version |
@@ -19,3 +15,10 @@ Versions of this repo. When doing pull requests, target the version branch you w
 | [`1.2`](https://github.com/sirn-se/websocket-php/tree/1.2.0) | - | - | 🟥 Not supported |
 | [`1.1`](https://github.com/sirn-se/websocket-php/tree/1.1.0) | - | - | 🟥 Not supported |
 | [`1.0`](https://github.com/sirn-se/websocket-php/tree/1.0.0) | - | - | 🟥 Not supported |
+
+This repo uses strict [Semantic Versioning](https://semver.org/).
+
+* MAJOR version when introducing breaking changes. Ask first.
+* MINOR version when adding features. Target **Upcoming** branch.
+* PATCH version when fixing bugs and equivalent changes. Target **Current** branch and possibly one or more **Bug fix** branches.
+* Never target **Not supported** branches.
