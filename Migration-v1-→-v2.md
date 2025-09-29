@@ -33,7 +33,7 @@ The Client `receive()` method always return an instance of Message (Text, Binary
 
 You are encouraged to read incoming messages using [listener callback methods](https://github.com/sirn-se/websocket-php/blob/2.0.0/docs/Client.md#subscribe-operation) instead.
 
-The Server no longer has the `receive()` method. Receiving ,use use [listener callback methods](https://github.com/sirn-se/websocket-php/blob/2.0.0/docs/Server.md#message-listeners).
+The Server no longer has the `receive()` method. Receiving, use [listener callback methods](https://github.com/sirn-se/websocket-php/blob/2.0.0/docs/Server.md#message-listeners).
 
 ## Sending messages
 
