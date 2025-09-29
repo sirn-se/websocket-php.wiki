@@ -24,7 +24,7 @@ This affects the following classes;
 * MiddlewareHandler
 * All middlewares
 
-He following methods (when applicable) are removed;
+The following methods (when applicable) are removed;
 * `setLogger()`
 * `getTimeout()`
 * `setTimeout()`
