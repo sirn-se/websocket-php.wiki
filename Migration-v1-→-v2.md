@@ -6,7 +6,7 @@ Where `1.x` was configured by using an array of options on the constructor, `2.x
 
 ```php
 new WebSocket\Client(string $uri)
-new WebSocket\Server(bool ssl, int port)
+new WebSocket\Server(bool $ssl, int $port)
 
 setLogger(Psr\Log\LoggerInterface $logger) // logger
 setTimeout(int $timeout) // timeout
