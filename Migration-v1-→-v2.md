@@ -2,7 +2,7 @@ Version `2.x` has significant changes compared to previous version. Amongst othe
 
 ## Constructor and configuration
 
-Where `1.x` was configured by using an array of options on the constructor, `2.x` provides a number of configuration methods instead. Replace configuration with a call to applicable metods instead.
+Where `1.x` was configured by using an array of options on the constructor, `2.x` provides a number of configuration methods instead. Replace configuration with a call to corresponding method instead.
 
 ```php
 new WebSocket\Client(string $uri)
