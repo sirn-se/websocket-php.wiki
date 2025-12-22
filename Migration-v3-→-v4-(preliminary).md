@@ -46,3 +46,4 @@ $source->setConfiguration($clonedConfiguration);
 
 ## Extending
 
+- Internal HTTP Message classes (`WebSocket\Http\Message`, `WebSocket\Http\Request`, `WebSocket\Http\Response` and `WebSocket\Http\ServerReques`) have been removed.
