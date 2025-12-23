@@ -1,7 +1,7 @@
 | Version | Branch | PHP | Status |
 | --- | --- | --- | --- |
 | `4.0` | tbc | `^8.1` | ⬜ Upcoming major version |
-| `3.7` | tbc | `^8.1` | ⬜ Upcoming minor version |
+| `3.7` | `v3.7-main` | `^8.1` | ⬜ Upcoming minor version |
 | [`3.6`](https://github.com/sirn-se/websocket-php/tree/3.6.0) | `v3.6-main` | `^8.1` | 🟩 Current version |
 | [`3.5`](https://github.com/sirn-se/websocket-php/tree/3.5.0) | `v3.5-main` | `^8.1` | 🟨 Bug fixes only |
 | [`3.4`](https://github.com/sirn-se/websocket-php/tree/3.4.0) | `v3.4-main` | `^8.1` | 🟥 Not supported |
